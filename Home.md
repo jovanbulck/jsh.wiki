@@ -2,7 +2,7 @@ Welcome to the jsh wiki!
 
 ## About
 
-jsh (jo-shell): A proof-of-concept UNIX shell implementation. `jsh` is free software and makes use of the `GNU Readline` library for input line editing and history.
+jsh (jo-shell): A proof-of-concept UNIX shell implementation. `jsh` is free software and makes use of the `GNU Readline` library for input line editing and history. See [this page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running) for help on compiling and running `jsh`.
 
 ##  Configuration files:
  * `~/.jshrc`: file containing commands to be executed at login
