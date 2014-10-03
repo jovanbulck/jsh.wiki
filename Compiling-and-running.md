@@ -1,4 +1,4 @@
-# Compiling and running `jsh`
+# Compiling and running jsh
 General steps to compile `jsh`:
 
 * clone this respository: `git clone git@github.com:jovanbulck/jo-shell.git`
