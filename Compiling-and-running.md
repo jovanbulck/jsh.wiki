@@ -20,3 +20,7 @@ Install the packages `libreadline6` and `libreadline6-dev`
 
 ## Mac OS X
 todo; maybe
+
+install command line developping tools (`gcc`, `make`, ...):
+* option 1: install Xcode via the Mac App store
+* option 2: only install the command line tools, using [this github project](https://github.com/kennethreitz/osx-gcc-installer)
