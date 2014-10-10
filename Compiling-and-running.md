@@ -24,7 +24,7 @@ Install the necessary packages:
     $ tce-load -wi git ncurses compiletc readline readline-dev
 
 ## Mac OS X
-1. install command line developping tools (`gcc`, `make`, ...):
+1. Install command line developping tools (`gcc`, `make`, ...):
   * option 1: install Xcode via the Mac App store
   * option 2: only install the command line tools, using [this github project](https://github.com/kennethreitz/osx-gcc-installer)
 2. Point to right readline library
