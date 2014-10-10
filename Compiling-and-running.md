@@ -18,6 +18,10 @@ Readline is provided by the `readline` package in the `core` repository. See the
 ### Ubuntu
 Install the packages `libreadline6` and `libreadline6-dev`
 
+### Tiny Core Linux
+Install the necessary packages:
+$ tce-load -wi git ncurses compiletc readline readline-dev
+
 ## Mac OS X
 1. install command line developping tools (`gcc`, `make`, ...):
   * option 1: install Xcode via the Mac App store
