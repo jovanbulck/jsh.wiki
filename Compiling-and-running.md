@@ -20,7 +20,8 @@ Install the packages `libreadline6` and `libreadline6-dev`
 
 ### Tiny Core Linux
 Install the necessary packages:
-$ tce-load -wi git ncurses compiletc readline readline-dev
+
+    $ tce-load -wi git ncurses compiletc readline readline-dev
 
 ## Mac OS X
 1. install command line developping tools (`gcc`, `make`, ...):
