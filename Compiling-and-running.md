@@ -24,5 +24,5 @@ Install the packages `libreadline6` and `libreadline6-dev`
   * option 1: install Xcode via the Mac App store
   * option 2: only install the command line tools, using [this github project](https://github.com/kennethreitz/osx-gcc-installer)
 2. Point to right readline library
-  * Install newest readline library via Homebrew or Macports. 
-  * Then, change the last line of the `Makefile` to compile with `-L<path_to_readline_lib> -lreadline`.
+  * Install newest readline library via Homebrew or Macports.
+3. Compile with the `make` command
