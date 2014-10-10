@@ -19,7 +19,6 @@ Readline is provided by the `readline` package in the `core` repository. See the
 Install the packages `libreadline6` and `libreadline6-dev`
 
 ## Mac OS X
-
 1. install command line developping tools (`gcc`, `make`, ...):
   * option 1: install Xcode via the Mac App store
   * option 2: only install the command line tools, using [this github project](https://github.com/kennethreitz/osx-gcc-installer)
