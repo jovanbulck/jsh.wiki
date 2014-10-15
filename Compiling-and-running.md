@@ -14,10 +14,14 @@ Note: to disable debug info, do one of the following:
 
 ## Linux
 ### ArchLinux
-Readline is provided by the `readline` package in the `core` repository. See the [ArchWiki page](https://wiki.archlinux.org/index.php/Readline) on GNU Readline for additional configuration info.
+Install the necessary packages:
+
+    $ sudo pacman -S readline
 
 ### Ubuntu
-Install the packages `libreadline6` and `libreadline6-dev`
+Install the necessary packages:
+
+    $ sudo apt-get install libreadline6-dev
 
 ### Tiny Core Linux
 Install the necessary packages:
