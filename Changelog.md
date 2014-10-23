@@ -1,1 +1,1 @@
-This page lists all changes made to the `jsh` source code since [the latest release](https://github.com/jovanbulck/jo-shell/releases/tag/v1.1.0). On commiting changes to the `master` branch, this page should be updated.
+This page lists all changes made to the `jsh` source code since [the latest release](https://github.com/jovanbulck/jo-shell/releases/latest). On commiting changes to the `master` branch, this page should be updated.
