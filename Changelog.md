@@ -2,6 +2,9 @@ This page lists all changes made to the `jsh` source code since [the latest rele
 
 ## Changes to be included in the next release
 
+* `source` built_in
+* `alias` bugfix allowing redefinition of an alias
+
 ## Changes for release 1.1.0
 
 * A minor improvement to the first stable jsh release: added a `--version` option to query the current version number.
@@ -20,3 +23,4 @@ The first stable `jsh` release! An overview of the major features:
 * persistent configuration using `~/.jshrc` configuration file
 * `jsh` command line options
 * compilation and installation of a `man` page using a Makefile
+* tested on Linux (Arch, Ubuntu, Tinycore) and Mac OS X
