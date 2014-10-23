@@ -16,3 +16,7 @@ The first stable `jsh` release! An overview of the major features:
   * commands with space delimited options: lookup using the `PATH` environment variable
   * alias substitution
   * a number of special shell `built_in` commands: `T F alias cd color debug exit history prompt shcat unalias`
+* inputline editing and history using `GNU readline`
+* persistent configuration using `~/.jshrc` configuration file
+* `jsh` command line options
+* compilation and installation of a `man` page using a Makefile
