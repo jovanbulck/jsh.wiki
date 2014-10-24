@@ -39,4 +39,4 @@
 * Choose wisely between `for` and `while` loops: keep readability, elegance and compactness in mind.
 * Whenever possible, choose the `bool` datatype defined in `stdbool.h` over integers
 * Don't use magic numbers; use `#define key value` instead.
-* Multiline macro's should always go into a `do .. while(false)` loop: see e.g. [this rationale](http://stackoverflow.com/questions/154136/do-while-and-if-else-statements-in-c-c-macros)
+* Multiline macro's should always go into a `do { .. } while(false)` loop: see e.g. [this rationale](http://stackoverflow.com/questions/154136/do-while-and-if-else-statements-in-c-c-macros)
