@@ -35,6 +35,7 @@ Install the necessary packages:
 2. Readline should work now; if not try installing `readline` and/or `bash`
 3. always use `gmake` instead of `make`
 4. Change the line "CC = gcc" to "CC = gcc48" in the Makefile
+
 ## Mac OS X
 1. Install command line developping tools (`gcc`, `make`, ...):
   * option 1: install Xcode via the Mac App store
