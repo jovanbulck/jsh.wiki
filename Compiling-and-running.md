@@ -24,9 +24,9 @@ Install the necessary packages:
     $ sudo apt-get install libreadline6-dev
 
 ### Tiny Core Linux
-Install the necessary packages:
+Currently, the provided binaries fail to run for Tiny Core Linux. You have to compile it yourself. Install the necessary packages:
 
-    $ tce-load -wi git ncurses compiletc readline readline-dev
+    $ tce-load -wi git ncurses compiletc readline-dev
 
 ## BSD UNIX
 
