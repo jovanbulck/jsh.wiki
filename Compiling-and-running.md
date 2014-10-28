@@ -37,6 +37,7 @@ Only Free BSD was tried:
 3. always use `gmake` instead of `make`
 4. Change the line "CC = gcc" to "CC = gcc48" in the Makefile
 
+TODO update db ??
 
 ## Mac OS X
 1. Install command line developping tools (`gcc`, `make`, ...):
