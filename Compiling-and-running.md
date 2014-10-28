@@ -29,7 +29,6 @@ Install the necessary packages:
     $ tce-load -wi git ncurses compiletc readline readline-dev
 
 ## BSD UNIX
-Only Free BSD was tried:
 
 ### FreeBSD 10.0
 1. Install `gmake` (GNU make) and `gcc` packages with `pkg install`
