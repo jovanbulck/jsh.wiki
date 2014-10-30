@@ -1,9 +1,12 @@
 This page lists all changes made to the `jsh` source code since [the latest release](https://github.com/jovanbulck/jo-shell/releases/latest). On commiting changes to the `master` branch, this page should be updated.
 
-## Changes to be included in the next release
+## Changes to be included in the next release (now in `master`)
 
 * `source` built_in
 * `alias` bugfix allowing redefinition of an alias
+*  Major new feature: context-sensitive ("comd" grammar) custom GNU readline completion of built_ins, aliases, a number of predefined UNIX commands and some custom completion for some UNIX commands: git, apt-get, make, jsh, ...
+- Makefile now automatically builds a version string, containing info of the machine + added a 'release' make target for making releases with a release version string
+- partially started the source code re-organizing into cohesive modules, as discussed in issue #46 
 
 ## Changes for release 1.1.0
 
