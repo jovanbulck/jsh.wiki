@@ -20,7 +20,10 @@ hello world! This is the proof of concept jo-shell
 
 ```
 ## Sample ~/.jshrc file
-```
+
+
+Sample `~/.jshrc` file:
+``` sh
 # This example file is part of jsh (jo-shell): A basic UNIX shell implementation in C
 #
 # ~/.jshrc : file containing jsh-shell commands executed by jsh on startup of an interactive
@@ -57,7 +60,9 @@ alias test      "echo \"this is a \\\backslash\"; echo jo&&    pwd"
 ```
 
 ## Sample ~/.jsh_logout file
-```
+
+Sample `~/.jsh_logout` file:
+``` sh
 # This example file is part of jsh (jo-shell): A basic UNIX shell implementation in C
 #
 # ~/.jsh_logout: a file containing jsh-shell commands executed by jsh when exiting
