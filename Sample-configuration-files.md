@@ -65,6 +65,8 @@ alias test      "echo \"this is a \\\backslash\"; echo jo&&    pwd"
 
 ## Sample ~/.jsh_logout file
 
+The content of this file is interpreted line per line by `jsh` at logout of an interactive session. This can for example be useful to print an exit message or clear the terminal screen. Note static output can be combined with the output of shell commands, as shown in the example below. (Currently this is still a bit messy as there's not yet support for a `printf` built_in and/or back ticks for command evaluation...)
+
 Sample `~/.jsh_logout` file:
 ``` sh
 # This example file is part of jsh (jo-shell): A basic UNIX shell implementation in C
@@ -109,3 +111,7 @@ printf "\\033[0m"           # restore normal color
 # read      # (future) shell built_in that reads a single line from the user
 # sl        # steam locomotive before exiting
 ```
+This is how it looks in a terminal:
+
+![jsh_logout_screenshot](https://cloud.githubusercontent.com/assets/2464627/4868361/33c30942-613f-11e4-889b-8adfef59ee41.png)
+
