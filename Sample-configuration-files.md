@@ -7,7 +7,7 @@ The content of this file is printed at login of an interactive session. Note thi
 If you want a mix of static strings and shell command output to be printed at login, include them in `~/.jshrc` or `source` a separate file from there. Take a look at the `~/.jsh_logout` file below for an example of static `printf` statements combined with shell command output.
 
 
-Sample `~/.jshrc` file:
+Sample `~/.jsh_login` file:
 ```
 
 hello world! This is the proof of concept jo-shell
