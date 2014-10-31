@@ -78,7 +78,7 @@ Sample `~/.jsh_logout` file:
 clear
 
 ################ 2. print GNU ascii art and jsh-info ################
-# NOTE: backspaces has to be '\\' escaped
+# NOTE: backspaces have to be '\\' escaped
 
 printf "\\033[1;34m"        # toggle ascii art color (blue)
 printf "  ,= ,-_-. =.\\n"
