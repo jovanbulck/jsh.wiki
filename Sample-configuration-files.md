@@ -36,12 +36,6 @@ alias q         exit
 alias h         "cat ~/.jsh_history"
 alias test      "echo \"this is a \\\backslash\"; echo jo&&    pwd"
 
-alias data      "cd /media/DATA/"
-alias cs        "cd /media/DATA/Documenten/KUL/CW"
-alias c         "cd /media/DATA/Documenten/Programming/C"
-alias jshell    "cd /media/DATA/Documenten/Programming/C/shell/jo-shell"
-alias thesis    "cd /media/DATA/Documenten/KUL/CW/2eFase/thesis/thesis"
-
 ################ 3. Some more examples/ideas ################
 
 # color on
