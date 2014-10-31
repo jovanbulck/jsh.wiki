@@ -1,8 +1,21 @@
-Welcome to the jsh wiki!
+Welcome to the `jsh` wiki!
 
-## About
+# About
 
-jsh (jo-shell): A proof-of-concept UNIX shell implementation. `jsh` is free software and makes use of the `GNU Readline` library for input line editing and history. See [this page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running) for help on compiling and running `jsh`.
+`jsh` (jo-shell): A basic UNIX shell implementation in C. `jsh` is free software and makes use of the `GNU Readline` library for input line editing and history.
+
+# Compiling and Running
+
+`jsh` has been written with portability in mind. `jsh` should run on any POSIX compliant OS. We succesfully compiled `jsh` for various platforms, including Linux (Arch, Ubuntu, Tinycore), Mac OS X and BSD UNIX (FreeBSD). See [this page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running) for help on compiling `jsh` for your system. If you run into problems compiling `jsh` for your platform, [let us know](https://github.com/jovanbulck/jo-shell/issues). If you tested `jsh` for another platform, feel free to edit the [wiki page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running).
+
+See [this page](https://github.com/jovanbulck/jo-shell/wiki/Sample-configuration-files) for help on customizing `jsh` for your personal use.
+
+# Developers, developers, developers
+
+You are welcome to collaborate by opening a pull request and/or claiming an issue. See [this page](https://github.com/jovanbulck/jo-shell/wiki/Coding-guidelines) for some coding guidelines all pull requests should confirm to.
+
+# Further info
+This section lists general info. See also `man jsh`.
 
 ##  Configuration files:
  * `~/.jshrc`: file containing commands to be executed at login
