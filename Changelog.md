@@ -9,6 +9,8 @@ This page lists all changes made to the `jsh` source code since [the latest rele
   - some custom completion for some UNIX commands: git, apt-get, make, jsh, ...
 * Makefile now automatically builds a version string, containing info of the machine + added a 'release' make target for making releases with a release version string
 * partially started the source code re-organizing into cohesive modules, as discussed in issue #46 
+* added a jsh_logout file, containing shell commands to be executed at logout of an interactive session
+* fixed the ugly EOF (^D) exiting by outputting an extra newline iff EOF
 
 ## Changes for release 1.1.0
 
