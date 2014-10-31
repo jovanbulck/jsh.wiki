@@ -1,7 +1,13 @@
+This page lists example configuration files interpreted by `jsh`. These examples should clarify the use of these files and sketch some possibilities for a custom `jsh` shell.
+
 ## Sample ~/.jsh_login file
 
-Note this file is *verbatim* printed. Don't include shell commands to be executed here, but in `~/.jshrc` instead.
+The content of this file is printed at login of an interactive session. Note this file is printed *verbatim*. Don't include shell commands to be executed here, put them in `~/.jshrc` instead. Also note it is impossible to '#' comment lines here, as they are not interpreted by the shell.
 
+If you want a mix of static strings and shell command output to be printed at login, include them in `~/.jshrc` or `source` a separate file from there. Take a look at the `~/.jsh_logout` file below for an example of static `printf` statements combined with shell command output.
+
+
+Sample `~/.jshrc` file:
 ```
 
 hello world! This is the proof of concept jo-shell
