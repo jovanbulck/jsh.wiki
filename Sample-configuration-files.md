@@ -19,8 +19,12 @@ hello world! This is the proof of concept jo-shell
                 /___/                                           
 
 ```
-## Sample ~/.jshrc file
+This is how it looks in a terminal: 
 
+![jsh_login-screenshot](https://cloud.githubusercontent.com/assets/2464627/4868183/43122100-613d-11e4-83e6-e582efe0af3e.png)
+
+## Sample ~/.jshrc file
+The content of this file is interpreted line per line by the `jsh` shell at login of an interactive session. You can include any command that is understood by the `jsh` grammar here. Note a character preceded by a '\' is escaped by `jsh`'s shell expansion. Also note one can escape a arbitrary string by "quoting" it.
 
 Sample `~/.jshrc` file:
 ``` sh
