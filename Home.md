@@ -6,7 +6,12 @@ Welcome to the `jsh` wiki!
 
 # Compiling and Running
 
-`jsh` has been written with portability in mind. `jsh` should run on any POSIX compliant OS. We succesfully compiled `jsh` for various platforms, including Linux (Arch, Ubuntu, Tinycore), Mac OS X and BSD UNIX (FreeBSD). See [this page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running) for help on compiling `jsh` for your system. If you run into problems compiling `jsh` for your platform, [let us know](https://github.com/jovanbulck/jo-shell/issues). If you tested `jsh` for another platform, feel free to edit the [wiki page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running).
+`jsh` has been written with portability in mind. It should run on any POSIX compliant OS. We successfully compiled `jsh` for various platforms, including:
+- Linux: Arch, Ubuntu, Tinycore
+- Mac OS X
+- BSD UNIX (FreeBSD).
+
+See [this page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running) for help on compiling `jsh` for your system. If you run into problems compiling `jsh` for your platform, [let us know](https://github.com/jovanbulck/jo-shell/issues). If you tested `jsh` for another platform, feel free to edit the [wiki page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-running) to include build instructions.
 
 See [this page](https://github.com/jovanbulck/jo-shell/wiki/Sample-configuration-files) for help on customizing `jsh` for your personal use.
 
