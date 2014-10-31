@@ -1,4 +1,4 @@
-# Sample ~/.jsh_login file
+## Sample ~/.jsh_login file
 
 Note this file is *verbatim* printed. Don't include shell commands to be executed here, but in `~/.jshrc` instead.
 
@@ -13,7 +13,7 @@ hello world! This is the proof of concept jo-shell
                 /___/                                           
 
 ```
-# Sample ~/.jshrc file
+## Sample ~/.jshrc file
 ```
 # This example file is part of jsh (jo-shell): A basic UNIX shell implementation in C
 #
@@ -56,7 +56,7 @@ alias thesis    "cd /media/DATA/Documenten/KUL/CW/2eFase/thesis/thesis"
 # jsh --version
 ```
 
-# Sample ~/.jsh_logout file
+## Sample ~/.jsh_logout file
 ```
 # This example file is part of jsh (jo-shell): A basic UNIX shell implementation in C
 #
