@@ -1,4 +1,4 @@
-This page lists example configuration files interpreted by `jsh`. These examples should clarify the use of these files and sketch some possibilities for a custom `jsh` shell.
+This page lists example configuration files interpreted by `jsh`. This should clarify the use of these files and sketch some possibilities for a custom `jsh` shell.
 
 ## Sample ~/.jsh_login file
 
@@ -65,7 +65,7 @@ alias test      "echo \"this is a \\\backslash\"; echo jo&&    pwd"
 
 ## Sample ~/.jsh_logout file
 
-The content of this file is interpreted line per line by `jsh` at logout of an interactive session. This can for example be useful to print an exit message or clear the terminal screen. Note static output can be combined with the output of shell commands, as shown in the example below. (Currently this is still a bit messy as there's not yet support for a `printf` built_in and/or back ticks for command evaluation...)
+The content of this file is interpreted line per line by `jsh` at logout of an interactive session. It can for example be useful to print an exit message or clear the terminal screen, especially when nesting several `jsh` sessions. Note static output can be combined with the output of shell commands, as shown in the example below. (Currently this is still a bit messy as there's not yet support for a `printf` built_in and/or back ticks for command evaluation...)
 
 Sample `~/.jsh_logout` file:
 ``` sh
@@ -115,3 +115,21 @@ This is how it looks in a terminal:
 
 ![jsh_logout_screenshot](https://cloud.githubusercontent.com/assets/2464627/4868361/33c30942-613f-11e4-889b-8adfef59ee41.png)
 
+## Sample ~/.inputrc file
+
+`jsh` uses the GNU `readline` library for user input line editing and history. `Readline`'s behavior can be customized by including [commands](http://cnswww.cns.cwru.edu/php/chet/readline/readline.html#SEC9) in the `~/.inputrc` file.
+
+When `jsh` starts up, `readline` automatically reads the init file. From the [readline doc](http://cnswww.cns.cwru.edu/php/chet/readline/readline.html#SEC9): "The name of this file is taken from the value of the environment variable INPUTRC. If that variable is unset, the default is `~/.inputrc'. If that file does not exist or cannot be read, the ultimate default is `/etc/inputrc'." Note that in the future `jsh` will change some of `readline`'s default settings, still allowing a user to override these (by re-loading the `~/.inputrc` file after changing the defaults).
+
+A sample `~/.inputrc` file:
+```sh
+#### an ~/.inputrc file demonstrating some useful 'readline' settings ####
+
+set completion-ignore-case on           # filename matching and completion in a case-insensitive fashion (default off)
+set colored-stats on                    # display possible completions using different colors to indicate their file type (default off)
+set print-completions-horizontally on   # display completions with matches sorted horizontally in alphabetical order, rather than down the screen (default off)
+set show-all-if-ambiguous on            # list all matching possibilities immediately instead of hitting TAB twice (default off)
+set expand-tilde on                     # tilde expansion is performed on word completion (default off)
+set completion-query-items number       # set the number of possible completions that determine when the user is asked whether the list of possibilities should be displayed (default 100)
+set history-size number                 # set the maximum number of history entries saved in the history list (default unlimited)
+```
