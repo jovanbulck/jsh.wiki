@@ -16,11 +16,13 @@
 * All functions should have doc. Write something as:
 ```c
  /*
-  * function_name: short description, potentially mentioning @arg(arg_name)
-  * @arg arg_name: optional additional info about arguments
+  * function_name: short description, potentially mentioning @param(arg_name)
+  * @arg arg_name         : info on the first argument
+  * @arg longer_arg_name  : info on the second argument
   * @return: info on the returned value, if any
+  * @note: additional info, if any
   */
-  return_type function_name(arg_type arg_name)
+  return_type function_name(arg_type1 arg_name, arg_type2 longer_arg_name)
 ```
 * `if then else` and related syntax is formatted as follows:
 ```c
