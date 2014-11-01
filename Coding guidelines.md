@@ -14,7 +14,7 @@
 * 'Private' helper function defintions are listed at the start of the C file.
 * Put generic helper function definitions that can be re-used accross the code base, in `jsh-common.h`
 * All functions should have doc. Write something as:
-```
+```c
  /*
   * function_name: short description, potentially mentioning @arg(arg_name)
   * @arg arg_name: optional additional info about arguments
@@ -23,7 +23,7 @@
   return_type function_name(arg_type arg_name)
 ```
 * `if then else` and related syntax is formatted as follows:
-```
+```c
     if (condition)
         single_line_cmd;
 
