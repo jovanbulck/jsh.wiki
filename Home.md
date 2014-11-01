@@ -104,3 +104,47 @@ The `jsh` shell can execute any executable, identified by either an absolute or 
 * `shcat`
 * `alias`       // syntax: alias key "value with spaces"
 * `unalias`
+
+
+## Supported shell grammar
+
+The following grammar is currently supported.
+
+```
+ input  :=    expr
+
+ expr   :=    <space>expr         // expr is a logical combination of cmds
+              expr<space>
+              expr #comment
+              "expr"
+              (expr)
+              expr ; expr
+              expr && expr
+              expr || expr
+              cmd
+
+ cmd    :=    cmd | cmd           // cmd is the unit of truth value evaluation
+              cmd >> path         // note: pipe redirection get priority over explicit redirection
+              cmd 2> path
+              cmd > path
+              cmd < path
+              cmd &               *TODO not yet implemented
+              comd
+
+ comd   :=    comd option         // comd is the unit of fork / built_in
+              alias               // note priority: alias > built_in > executable
+              built_in
+              executable_path     // relative (using the PATH env var) or absolute
+
+ alias  :=    (expr)              // alias is a symbolic linkt to an expr
+```
+
+Currenly supported built_ins:
+* `cd`
+* `color`
+* `debug`
+* `exit`
+* `history`
+* `shcat`
+* `alias`       // syntax: alias key "value with spaces"
+* `unalias`
