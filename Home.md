@@ -5,7 +5,8 @@ Welcome to the `jsh` wiki! You can find up-to-date information on the `jsh` proj
                      / // __ \ ______ / ___// __ \ / _ \ / // / 
                     / // /_/ //_____/(__  )/ / / //  __// // /  
                  __/ / \____/       /____//_/ /_/ \___//_//_/   
-                /___/                                           
+                /___/       
+                              a basic UNIX shell implementation in C
 ```
 ## Quick navigation
 
