@@ -1,8 +1,10 @@
-General steps to compile `jsh`:
+General steps to build `jsh`:
 
-* clone this respository: `git clone git@github.com:jovanbulck/jo-shell.git`
-* change the directory: `cd jo-shell`
-* execute the Makefile: `make`
+1. clone this respository: `git clone git@github.com:jovanbulck/jo-shell.git`
+2. change the directory: `cd jo-shell`
+3. execute the Makefile to make a `jsh` binary in the current directory: `make`
+4. if desired, install a `jsh` binary in `/usr/local/bin/` and `man` page in `/usr/local/share/man/man1/`: 
+`sudo make install`
 
 Note: to disable debug info, do one of the following:
  * type `debug off`
