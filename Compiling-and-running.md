@@ -1,4 +1,4 @@
-# General building
+# General building steps
 This page documents the `jsh` build process. Note you can [download](https://github.com/jovanbulck/jo-shell/releases/latest) pre-built binaries for all official `jsh` releases. This section lists the general platform-independent steps to build `jsh` yourself. See the next sections for platform-dependent instructions and dependencies.
 
 Clone this repository and change the directory: 
@@ -17,9 +17,15 @@ Done! You should have a working binary of `jsh` now. Execute with `./jsh`. Note 
  * include the line "`debug off`" in `~/.jshrc`
  * pass the `-DNODEBUG` flag to the compiler in the Makefile 
 
-# Dependencies
- * `jsh` uses the [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) library. The following section list platform specific info to resolve the `libreadline` dependency.
- * The `Makefile` requires [GNU Make](https://www.gnu.org/software/make/) and some basic UNIX utilities such as `install`, `uname`, `date` and `sed`. This should be no problem, as they are widely available and installed on any basic UNIX system.
+# Dependencies overview
+
+The following table lists the dependencies needed to succesfully build `jsh`:
+
+| Dependency | Rationale | Where to get it|
+|------------|-----------|--------------|
+| [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) | `jsh` uses the `readline` library for user input line editing, autocompletion and command history. | The following section list platform specific info to resolve the `libreadline` dependency. |
+| [GNU Make](https://www.gnu.org/software/make/) | The `Makefile` uses some GNU Make specific features. | Most operating systems provide `make` in the standard package manager. Note BSD provides its own (incompatible) version of `make`. See below. |
+| basic UNIX utilities: `install`, `uname`, `date`, `sed` | Theses utilites are used by the `Makefile` during the build process | Getting these utilites should be no problem, as they are widely available and installed on any basic UNIX system. |
 
 # Platform dependent instructions
 This section lists all platform-dependent instruction for the `jsh` build process. Feel free to edit if you want to add/enhance instructions.
