@@ -15,6 +15,11 @@ See [this page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-runnin
 
 See [this page](https://github.com/jovanbulck/jo-shell/wiki/Sample-configuration-files) for help on customizing `jsh` for your personal use.
 
+Note: to disable debug info, do one of the following:
+ * type `debug off`
+ * run `jsh` with the `--nodebug` option
+ * include the line "`debug off`" in `~/.jshrc`
+ * change the initialisation of the `DEBUG` global variable in `jsh.c`
 
 # Developers, developers, developers
 
