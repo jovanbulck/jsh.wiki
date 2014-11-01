@@ -1,6 +1,6 @@
 This page lists an online txt version of the latest `man jsh`:
 
-```man
+```
 JSH(1)				 jsh man page				JSH(1)
 
 NAME
