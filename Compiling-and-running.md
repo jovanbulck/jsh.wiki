@@ -27,19 +27,19 @@ This section lists all platform-dependent instruction for the `jsh` build proces
 ## Linux
 ### ArchLinux
 Install the necessary packages:
-
-    $ sudo pacman -S readline
-
+```sh
+$ sudo pacman -S readline
+```
 ### Ubuntu
 Install the necessary packages:
-
-    $ sudo apt-get install libreadline6-dev
-
+```sh
+$ sudo apt-get install libreadline6-dev
+```
 ### Tiny Core Linux
 Currently, the provided binaries fail to run for Tiny Core Linux. You have to compile it yourself. Install the necessary packages:
-
-    $ tce-load -wi git ncurses compiletc readline-dev
-
+```sh
+$ tce-load -wi git ncurses compiletc readline-dev
+```
 ## BSD UNIX
 
 ### FreeBSD 10.0
