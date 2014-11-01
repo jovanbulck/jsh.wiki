@@ -1,25 +1,19 @@
 # General building
 This page documents the `jsh` build process. Note you can [download](https://github.com/jovanbulck/jo-shell/releases/latest) pre-built binaries for all official `jsh` releases. This section lists the general platform-independent steps to build `jsh` yourself. See the next sections for platform-dependent instructions and dependencies.
 
-Clone this repository: 
+Clone this repository and change the directory: 
 ```sh
 $ git clone git@github.com:jovanbulck/jo-shell.git
-```
-Change the directory:
-```sh
 $ cd jo-shell
 ```
-Execute the Makefile to make a `jsh` binary in the current directory:
+Execute the Makefile to make a `jsh` binary in the current directory. If desired, install a `jsh` binary in `/usr/local/bin/` and `man` page in `/usr/local/share/man/man1/`:
 ```sh
 $ make
-```
-If desired, install a `jsh` binary in `/usr/local/bin/` and `man` page in `/usr/local/share/man/man1/`: 
-```sh
 $ sudo make install
 ```
-Done! You should have a working binary of `jsh` now. Execute with `./jsh`. Note that debugging output is turned on by default in non-release developer builds. To disable it, do one of the following:
+Done! You should have a working binary of `jsh` now. Execute with `./jsh`. Note that debugging output is turned on by default in non-release non-install developer builds. To disable it, do one of the following:
  * type `debug off`
- * run `jsh` with the `--nodebug` option
+ * run `./jsh` with the `--nodebug` option
  * include the line "`debug off`" in `~/.jshrc`
  * pass the `-DNODEBUG` flag to the compiler in the Makefile 
 
