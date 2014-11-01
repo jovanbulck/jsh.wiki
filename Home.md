@@ -1,4 +1,6 @@
-Welcome to the `jsh` wiki!
+Welcome to the `jsh` wiki! You can find up-to-date information on the `jsh` project here.
+
+## Quick navigation
 
 | About | Installation guide | Configuration | Documentation | Contributing |
 |-------|-------------------|---------------|--------------|--------------|
