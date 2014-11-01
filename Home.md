@@ -1,5 +1,12 @@
 Welcome to the `jsh` wiki! You can find up-to-date information on the `jsh` project here.
-
+```
+                       _                      __           __ __
+                      (_)____          _____ / /_   ___   / // /
+                     / // __ \ ______ / ___// __ \ / _ \ / // / 
+                    / // /_/ //_____/(__  )/ / / //  __// // /  
+                 __/ / \____/       /____//_/ /_/ \___//_//_/   
+                /___/                                           
+```
 ## Quick navigation
 
 | About | Installation guide | Configuration | Documentation | Contributing |
