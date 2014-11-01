@@ -1,17 +1,29 @@
-General steps to build `jsh`:
+# General building
+This section lists the general platform-independent steps to build `jsh`. See the next sections for platform-dependent instructions and dependencies.
 
-1. clone this respository: `git clone git@github.com:jovanbulck/jo-shell.git`
-2. change the directory: `cd jo-shell`
-3. execute the Makefile to make a `jsh` binary in the current directory: `make`
-4. if desired, install a `jsh` binary in `/usr/local/bin/` and `man` page in `/usr/local/share/man/man1/`: 
-`sudo make install`
-
-Note: to disable debug info, do one of the following:
+Clone this respository: 
+```sh
+$ git clone git@github.com:jovanbulck/jo-shell.git
+```
+Change the directory:
+```sh
+$ cd jo-shell
+```
+Execute the Makefile to make a `jsh` binary in the current directory:
+```sh
+$ make
+```
+If desired, install a `jsh` binary in `/usr/local/bin/` and `man` page in `/usr/local/share/man/man1/`: 
+```sh
+$ sudo make install
+```
+Done! You should have a working binary of `jsh` now. Execute with `./jsh`. Note that debugging output is turned on by default in non-release developer builds. To disable it, do one of the following:
  * type `debug off`
  * run `jsh` with the `--nodebug` option
  * include the line "`debug off`" in `~/.jshrc`
- * change the initialisation of the `DEBUG` global variable in `jsh.c`
+ * pass the `-DNODEBUG` flag to the compiler in the Makefile 
 
+# Platform dependent instructions -- resolving dependencies
 `jsh` uses the [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) library. The following sections list platform specific info to install the dependencies:
 
 ## Linux
