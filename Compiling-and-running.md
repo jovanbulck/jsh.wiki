@@ -1,7 +1,7 @@
 # General building
-This section lists the general platform-independent steps to build `jsh`. See the next sections for platform-dependent instructions and dependencies.
+This page documents the `jsh` build process. Note you can [download](https://github.com/jovanbulck/jo-shell/releases/latest) pre-built binaries for all official `jsh` releases. This section lists the general platform-independent steps to build `jsh` yourself. See the next sections for platform-dependent instructions and dependencies.
 
-Clone this respository: 
+Clone this repository: 
 ```sh
 $ git clone git@github.com:jovanbulck/jo-shell.git
 ```
@@ -28,7 +28,7 @@ Done! You should have a working binary of `jsh` now. Execute with `./jsh`. Note 
  * The `Makefile` requires [GNU Make](https://www.gnu.org/software/make/) and some basic UNIX utilities such as `install`, `uname`, `date` and `sed`. This should be no problem, as they are widely available and installed on any basic UNIX system.
 
 # Platform dependent instructions
-`jsh` uses the [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) library. The following sections list platform specific info to install the dependencies:
+This section lists all platform-dependent instruction for the `jsh` build process. Feel free to edit if you want to add/enhance instructions.
 
 ## Linux
 ### ArchLinux
