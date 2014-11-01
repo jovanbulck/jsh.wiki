@@ -23,7 +23,11 @@ Done! You should have a working binary of `jsh` now. Execute with `./jsh`. Note 
  * include the line "`debug off`" in `~/.jshrc`
  * pass the `-DNODEBUG` flag to the compiler in the Makefile 
 
-# Platform dependent instructions -- resolving dependencies
+# Dependencies
+ * `jsh` uses the [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) library. The following section list platform specific info to resolve the `libreadline` dependency.
+ * The `Makefile` requires [GNU Make](https://www.gnu.org/software/make/) and some basic UNIX utilities such as `install`, `uname`, `date` and `sed`. This should be no problem, as they are widely available and installed on any basic UNIX system.
+
+# Platform dependent instructions
 `jsh` uses the [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) library. The following sections list platform specific info to install the dependencies:
 
 ## Linux
