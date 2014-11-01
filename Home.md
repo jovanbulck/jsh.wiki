@@ -15,6 +15,7 @@ See [this page](https://github.com/jovanbulck/jo-shell/wiki/Compiling-and-runnin
 
 See [this page](https://github.com/jovanbulck/jo-shell/wiki/Sample-configuration-files) for help on customizing `jsh` for your personal use.
 
+
 # Developers, developers, developers
 
 You are welcome to collaborate by opening a pull request and/or claiming an issue. See [this page](https://github.com/jovanbulck/jo-shell/wiki/Coding-guidelines) for some coding guidelines all pull requests should confirm to.
