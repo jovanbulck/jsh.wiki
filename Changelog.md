@@ -12,13 +12,19 @@ This page lists all changes made to the `jsh` source code since [the latest rele
 * added a jsh_logout file, containing shell commands to be executed at logout of an interactive session
 * fixed the ugly EOF (^D) exiting by outputting an extra newline iff EOF
 
+## Changes for release 1.1.1
+
+* Format string vulnerability patch for the v1.1.0 release.
+
+Details: applied a format string vulnerability patch to the parsestream functions; passing `printf` may introduce format string vulnerabilities; one should pass the helper function `printf_verbatim` instead
+
 ## Changes for release 1.1.0
 
 * A minor improvement to the first stable jsh release: added a `--version` option to query the current version number.
 
 ## Changes for release 1.0.0
 
-The first stable `jsh` release! An overview of the major features:
+* The first stable `jsh` release! An overview of the major features:
 
 * `bash`-like shell grammar with support for:
   * logical expressions: `&& || ; ( ) # ""`
