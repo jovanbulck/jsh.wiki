@@ -1,6 +1,6 @@
 This page documents the `jsh` build process. Note you can [download](https://github.com/jovanbulck/jo-shell/releases/latest) pre-built binaries for all official `jsh` releases. Building `jsh` yourself should work fine too. `jsh` has been written with portability in mind. It should run on any POSIX compliant OS. We successfully compiled the shell for various platforms, including Linux (Arch, Ubuntu, TinyCore), Mac OS X and BSD UNIX (FreeBSD).
 
-This page provdes a step-by-step guide for compiling `jsh` If you run into problems compiling `jsh` for your platform, [let us know](https://github.com/jovanbulck/jo-shell/issues). If you tested `jsh` for another platform, feel free to edit/enhance the the platform dependent instructions below.
+This page provides a step-by-step guide for compiling `jsh` If you run into problems compiling `jsh` for your platform, [let us know](https://github.com/jovanbulck/jo-shell/issues). If you tested `jsh` for another platform, feel free to edit/enhance the the platform dependent instructions below.
 
 # General building steps
 This section lists the general platform-independent steps to build `jsh` yourself. See the next sections for platform-dependent instructions and dependencies.
