@@ -72,7 +72,9 @@ TODO update db ??
 
   * Make sure there's a symbolic link in `/usr/local/lib` to the `homebrew` installation lib directory. If not add one manually:
 
-    `$ ln -s /usr/local/lib/readline /usr/local/Cellar/readline/VERSION_NUMBER/lib/readline`
+    ```bash
+    $ ln -s /usr/local/lib/readline /usr/local/Cellar/readline/VERSION_NUMBER/lib/readline
+    ```
 
    * Alternatively, change the relevant line in the `Makefile` using -L to specify the homebrew installation lib directory instead of `/usr/local/lib`:
 
