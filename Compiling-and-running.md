@@ -61,18 +61,25 @@ $ tce-load -wi git ncurses compiletc readline-dev
 TODO update db ??
 
 ## Mac OS X
-1. Install command line developping tools (`gcc`, `make`, ...):
+1. Install command line developing tools (`gcc`, `make`, ...):
   * option 1: install Xcode via the Mac App store
   * option 2: only install the command line tools, using [this github project](https://github.com/kennethreitz/osx-gcc-installer)
 
-2. Point to right readline library
+2. Point to right readline library:
   * Install newest readline library via Homebrew or Macports:
-```bash
-$ brew install readline
-```
-  * Make sure there's a symbolic link to the newly installed `readline` library in `/usr/local/lib`. If not add one manually:
-```bash
-$ ln -s /usr/local/lib/readline /usr/local/Cellar/readline/VERSION_NUMBER/lib/readline
-```
+
+    `$ brew install readline`
+
+  * Make sure there's a symbolic link in `/usr/local/lib` to the `homebrew` installation lib directory. If not add one manually:
+
+    `$ ln -s /usr/local/lib/readline /usr/local/Cellar/readline/VERSION_NUMBER/lib/readline`
+
+   * Alternatively, change the relevant line in the `Makefile` using -L to specify the homebrew installation lib directory instead of `/usr/local/lib`:
+
+    ```make
+    ifeq ($(UNAME_S), Darwin)
+	      # link explicitely with readline library folder for Mac OS X (installed with homebrew)
+	      LINK = $(LN) -L/usr/local/lib/
+    ```
 
 3. Compile with the `make` command
