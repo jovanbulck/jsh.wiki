@@ -11,6 +11,8 @@ This page lists all changes made to the `jsh` source code since [the latest rele
 * partially started the source code re-organizing into cohesive modules, as discussed in issue #46 
 * added a jsh_logout file, containing shell commands to be executed at logout of an interactive session
 * fixed the ugly EOF (^D) exiting by outputting an extra newline iff EOF
+* wrote a `dialog` based sh installer shell script, as discussed in https://github.com/jovanbulck/jo-shell/issues/55
+* enhanced the makefile : various compile flags used by the installer + makefile auto-generates a man page with the filled in version number and data (using `sed`)
 
 ## Changes for release 1.1.1
 
