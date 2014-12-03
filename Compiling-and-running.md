@@ -64,6 +64,15 @@ TODO update db ??
 1. Install command line developping tools (`gcc`, `make`, ...):
   * option 1: install Xcode via the Mac App store
   * option 2: only install the command line tools, using [this github project](https://github.com/kennethreitz/osx-gcc-installer)
+
 2. Point to right readline library
-  * Install newest readline library via Homebrew or Macports.
+  * Install newest readline library via Homebrew or Macports:
+```bash
+$ brew install readline
+```
+  * Make sure there's a symbolic link to the newly installed `readline` library in `/usr/local/lib`. If not add one manually:
+```bash
+$ ln -s /usr/local/lib/readline /usr/local/Cellar/readline/VERSION_NUMBER/lib/readline
+```
+
 3. Compile with the `make` command
