@@ -85,8 +85,9 @@ TODO update db ??
 
     ```make
     ifeq ($(UNAME_S), Darwin)
-	      # link explicitely with readline library folder for Mac OS X (installed with homebrew)
-	      LINK = $(LN) -L/usr/local/lib/
+        # link explicitely with readline library folder
+        # for Mac OS X (installed with homebrew)
+        LINK = $(LN) -L/usr/local/Cellar/readline/VERSION_NUMBER/lib/readline
     ```
 
 3. Compile with the `make` command
