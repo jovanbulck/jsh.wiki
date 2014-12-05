@@ -2,6 +2,10 @@ This page lists all changes made to the `jsh` source code since [the latest rele
 
 ## Changes to be included in the next release (now in `master`)
 
+* none yet
+
+## Changes for release 1.2.0
+
 * `source` built_in
 * `alias` bugfix allowing redefinition of an alias
 *  Major new feature: context-sensitive ("comd" grammar) custom GNU readline completion:
