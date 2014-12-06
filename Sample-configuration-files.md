@@ -21,7 +21,7 @@ hello world! This is the proof of concept jo-shell
 ```
 This is how it looks in a terminal: 
 
-![jsh_login-screenshot](https://cloud.githubusercontent.com/assets/2464627/4868183/43122100-613d-11e4-83e6-e582efe0af3e.png)
+![jsh_login_screenshot](https://jovanbulck.github.io/jo-shell/wiki-images/jsh_login_screenshot.png)
 
 ## Sample ~/.jshrc file
 The content of this file is interpreted line per line by the `jsh` shell at login of an interactive session. You can include any command that is understood by the `jsh` grammar here. Note a character preceded by a '\' is escaped by `jsh`'s shell expansion. Also note one can escape a arbitrary string by "quoting" it.
@@ -35,7 +35,11 @@ Sample `~/.jshrc` file:
 
 ################ 1. define a custom prompt ################
 
-prompt "%u@%h[%s]::%d$ " 25     # user@hostname[exit_status]::pwd$ with max_pwd_length 25
+# a simple elegant prompt "user@hostname[exit_status]::pwd$ " with max_pwd_length 25
+# prompt "%u@%h[%s]::%d$ " 25
+
+# a prompt with advanced coloring enabled (see the above screenshot)
+prompt "%F%u%F{reset}@%F{black}%h%F{reset}[%F{cyan}%s%F{reset}]::%f{green}%d%f{reset}$ %F{resetall}" 25
 
 ################ 2. define some alias key value pairs ################
 # SYNTAX:       alias key "a value with spaces"
