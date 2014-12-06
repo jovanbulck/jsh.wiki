@@ -36,7 +36,7 @@ Sample `~/.jshrc` file:
 ################ 1. define a custom prompt ################
 
 # a simple elegant prompt "user@hostname[exit_status]::pwd$ " with max_pwd_length 25
-# prompt "%u@%h[%s]::%d$ " 25
+prompt "%u@%h[%s]::%d$ " 25
 
 # a prompt with advanced coloring enabled (see the above screenshot)
 prompt "%F%u%F{reset}@%F{black}%h%F{reset}[%F{cyan}%s%F{reset}]::%f{green}%d%f{reset}$ %F{resetall}" 25
