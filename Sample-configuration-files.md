@@ -39,7 +39,8 @@ Sample `~/.jshrc` file:
 prompt "%u@%h[%s]::%d$ " 25
 
 # a prompt with advanced coloring enabled (see the above screenshot)
-prompt "%F%u%F{reset}@%F{black}%h%F{reset}[%F{cyan}%s%F{reset}]::%f{green}%d%f{reset}$ %F{resetall}" 25
+# user@hostname[exit_status]::pwd[current_git_branch]$ with max_pwd_length 25
+prompt "%F%u%F{reset}@%F{black}%h%F{reset}[%F{cyan}%s%F{reset}]::%d%f{green}%g%f{reset}$ %F{resetall}" 25
 
 ################ 2. define some alias key value pairs ################
 # SYNTAX:       alias key "a value with spaces"
