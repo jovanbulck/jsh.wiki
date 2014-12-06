@@ -2,7 +2,8 @@ This page lists all changes made to the `jsh` source code since [the latest rele
 
 ## Changes to be included in the next release (now in `master`)
 
-* none yet
+- Support for user defined coloring of the prompt: use `%f{color_name}` to turn on non-bold text foreground coloring, `%F{color_name}` for **bold**/bright foreground text coloring and `%b{color_name}` for background coloring
+- support to show the current git branch (if any) in the prompt with `%g`
 
 ## Changes for release 1.2.0
 
