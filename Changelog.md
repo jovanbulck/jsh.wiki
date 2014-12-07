@@ -2,8 +2,30 @@ This page lists all changes made to the `jsh` source code since [the latest rele
 
 ## Changes to be included in the next release (now in `master`)
 
-- Support for user defined coloring of the prompt: use `%f{color_name}` to turn on non-bold text foreground coloring, `%F{color_name}` for **bold**/bright foreground text coloring and `%b{color_name}` for background coloring
-- support to show the current git branch (if any) in the prompt with `%g`
+work towards a new release:
+
+#### prompt customizing (issue #3 ):
+prompt expansion options are fully documented in the `man` page. Short summary below:
+
+- coloring options for prompt:
+   - %B turns on bold; %n restores normal
+   - %f{color_name} enables foreground text coloring
+   - %F{color_name} enables bold foreground text coloring
+   - %b{color_name} enables background coloring
+- various new prompt expansion options : 
+   - %U colors user name red and bold iff sudo activated
+   - %$ includes a '$' char or a '#' char iff sudo access is activated
+   - %S includes the return value of the last executed shell command, colored red and bold iff non-zero
+- directory expansion %d enhancements:
+   - truncate the directory to the first char *after* the first '/' within the cwd (else it looks like the root)
+   - replace the current user's home directory with '~' in %d prompt expansion
+
+#### git support in prompt:
+ - %g includes the git branch name iff the current working directory is a git repository
+ - %c includes  a  bold  and red '*' char iff the current working directory is a git repository and git indicates files have changed since the last commit
+
+#### technical things: 
+-  preprocessing of the prompt color options for max efficiency
 
 ## Changes for release 1.2.0
 
