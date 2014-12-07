@@ -26,6 +26,7 @@ prompt expansion options are fully documented in the `man` page. Short summary b
 
 #### technical things: 
 -  preprocessing of the prompt color options for max efficiency
+- fixed a bug to allow alias expansion when 'sourcing' files
 
 ## Changes for release 1.2.0
 
