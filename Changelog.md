@@ -7,17 +7,25 @@ This page lists all changes made to the `jsh` source code since [the latest rele
 
 ## Changes for release 1.2.0
 
-* `source` built_in
-* `alias` bugfix allowing redefinition of an alias
-*  Major new feature: context-sensitive ("comd" grammar) custom GNU readline completion:
+`jsh` 1.2.0 introduces some awesome new features on the user interface side: ;-)
+
+*  Major new feature: context-sensitive custom GNU **readline completion**:
   - built_ins, aliases and a number of predefined UNIX commands
-  - some custom completion for some UNIX commands: git, apt-get, make, jsh, ...
-* Makefile now automatically builds a version string, containing info of the machine + added a 'release' make target for making releases with a release version string
-* partially started the source code re-organizing into cohesive modules, as discussed in issue #46 
-* added a jsh_logout file, containing shell commands to be executed at logout of an interactive session
+  - some custom completion for some specific UNIX commands: `git, apt-get, make, jsh, ...`
+* wrote a `dialog` based sh **installer shell script**, as discussed in issue #55 
+* added a **jsh_logout file**, containing shell commands to be executed at logout of an interactive session
+* a new `source` built_in to interpret a given file line per line
 * fixed the ugly EOF (^D) exiting by outputting an extra newline iff EOF
-* wrote a `dialog` based sh installer shell script, as discussed in https://github.com/jovanbulck/jo-shell/issues/55
-* enhanced the makefile : various compile flags used by the installer + makefile auto-generates a man page with the filled in version number and data (using `sed`)
+
+This release also includes some work on the more technical side:
+
+* **Makefile** enhancements:
+   - now automatically builds a version string, containing info of the machine
+   - auto-generate a man page with the filled in version number and data (using `sed`)
+   - added a `make release` target for making releases with a release version string
+   - various compile flags used by the installer
+* `alias` bugfix allowing redefinition of an alias
+* partially started the source code re-organizing into cohesive modules, as discussed in issue #46 
 
 ## Changes for release 1.1.1
 
@@ -31,7 +39,7 @@ Details: applied a format string vulnerability patch to the parsestream function
 
 ## Changes for release 1.0.0
 
-* The first stable `jsh` release! An overview of the major features:
+The first stable `jsh` release! An overview of the major features:
 
 * `bash`-like shell grammar with support for:
   * logical expressions: `&& || ; ( ) # ""`
