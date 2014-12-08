@@ -28,6 +28,13 @@ prompt expansion options are fully documented in the `man` page. Short summary b
 -  preprocessing of the prompt color options for max efficiency
 - fixed a bug to allow alias expansion when 'sourcing' files
 
+## Changes for release 1.2.1
+
+jsh 1.2.1 fixes two minor bugs in the v1.2.0 release below:
+
+- Makefile fix for Mac OS X (defined empty variable)
+- `source` built_in bugfix allowing parsing of a file with `jsh` alias expansion
+
 ## Changes for release 1.2.0
 
 `jsh` 1.2.0 introduces some awesome new features on the user interface side: ;-)
