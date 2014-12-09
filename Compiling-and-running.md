@@ -42,7 +42,7 @@ The following table lists the dependencies needed to succesfully build `jsh`:
 |------------|-----------|--------------|
 | [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) | `jsh` uses the `readline` library for user input line editing, autocompletion and command history. | The following section lists platform specific info to resolve the `libreadline` dependency. |
 | [GNU Make](https://www.gnu.org/software/make/) | The `Makefile` uses some GNU Make specific features. | Most operating systems provide `make` in the standard package manager. Note BSD provides its own (incompatible) version of `make`. See below. |
-| [dialog](http://linux.die.net/man/1/dialog) | The `dialog` utility displays in-terminal dialog boxes. It is only needed if you want to use the [installer shell script](https://github.com/jovanbulck/jo-shell/blob/master/installer.sh). | Normally it is pre-installed on a Linux / BSD system, if not check your standard package manager. Note that Mac OS X doesn't provide the tool as far as we know. |
+| [dialog](http://linux.die.net/man/1/dialog) | The `dialog` utility displays in-terminal dialog boxes. It is only needed if you want to use the [installer shell script](https://github.com/jovanbulck/jo-shell/blob/master/installer.sh). | Normally it is pre-installed on a Linux / BSD system, if not see below. Note that Mac OS X doesn't provide the tool as far as we know. |
 | basic UNIX utilities: `install`, `uname`, `date`, `sed` | Theses utilites are used by the `Makefile` during the build process | Getting these utilites should be no problem, as they are widely available and installed on any basic UNIX system. |
 
 # Platform dependent instructions
