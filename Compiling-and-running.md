@@ -70,6 +70,13 @@ Install the necessary packages:
 sudo yum update
 sudo yum install git gcc readline-devel.i686
 ```
+
+For the dialog dependency install:
+
+```sh
+sudo yum install dialog-devel.i686
+```
+
 ## BSD UNIX
 
 ### FreeBSD 10.0
