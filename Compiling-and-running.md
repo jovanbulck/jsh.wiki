@@ -55,6 +55,12 @@ Currently, the provided binaries fail to run for Tiny Core Linux. You have to co
 ```sh
 $ tce-load -wi git ncurses compiletc readline-dev
 ```
+###Fedora
+Install the necessary packages:
+```sh
+sudo yum update
+sudo yum install git gcc readline-devel.i686
+```
 ## BSD UNIX
 
 ### FreeBSD 10.0
