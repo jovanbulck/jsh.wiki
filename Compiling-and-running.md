@@ -67,14 +67,14 @@ $ tce-load -wi git ncurses compiletc readline-dev
 ###Fedora
 Install the necessary packages:
 ```sh
-sudo yum update
-sudo yum install git gcc readline-devel.i686
+$ sudo yum update
+$ sudo yum install git gcc readline-devel.i686
 ```
 
 For the dialog dependency install:
 
 ```sh
-sudo yum install dialog-devel.i686
+$ sudo yum install dialog-devel.i686
 ```
 
 ## BSD UNIX
