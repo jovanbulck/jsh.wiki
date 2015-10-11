@@ -10,25 +10,20 @@ If you want a mix of static strings and shell command output to be printed at lo
 Sample `~/.jsh_login` file:
 ```
 
-hello world! This is the proof of concept jo-shell
-                       _                      __           __ __
-                      (_)____          _____ / /_   ___   / // /
-                     / // __ \ ______ / ___// __ \ / _ \ / // / 
-                    / // /_/ //_____/(__  )/ / / //  __// // /  
-                 __/ / \____/       /____//_/ /_/ \___//_//_/   
-                /___/                                           
-
+hello world! This is the proof of concept jsh shell
+                                      _     __ 
+                                     (_)__ / / 
+                                    / (_-</ _ \
+                                 __/ /___/_//_/
+                                |___/
 ```
-This is how it looks in a terminal: 
-
-![jsh_login_screenshot](https://jovanbulck.github.io/jo-shell/wiki-images/jsh_login_screenshot.png)
 
 ## Sample ~/.jshrc file
 The content of this file is interpreted line per line by the `jsh` shell at login of an interactive session. You can include any command that is understood by the `jsh` grammar here. Note a character preceded by a '\' is escaped by `jsh`'s shell expansion. Also note one can escape a arbitrary string by "quoting" it.
 
 Sample `~/.jshrc` file:
 ``` sh
-# This example file is part of jsh (jo-shell): A basic UNIX shell implementation in C
+# This example file is part of jsh: A basic UNIX shell implementation in C
 #
 # ~/.jshrc : file containing jsh-shell commands executed by jsh on startup of an interactive
 #   sesssion. This (example) file defines a custom prompt and loads some aliases.
@@ -74,7 +69,7 @@ The content of this file is interpreted line per line by `jsh` at logout of an i
 
 Sample `~/.jsh_logout` file:
 ``` sh
-# This example file is part of jsh (jo-shell): A basic UNIX shell implementation in C
+# This example file is part of jsh: A basic UNIX shell implementation in C
 #
 # ~/.jsh_logout: a file containing jsh-shell commands executed by jsh when exiting
 #   an interactive sesssion. This (example) file clears the screen, prints a blue ascii art
