@@ -8,8 +8,8 @@ This section lists the general platform-independent steps to build `jsh` yoursel
 1. Clone this repository and change the directory:
 
     ```sh
-    $ git clone git@github.com:jovanbulck/jo-shell.git
-    $ cd jo-shell
+    $ git clone git@github.com:jovanbulck/jsh.git
+    $ cd jsh
     ```
 2. Resolve the dependencies: see the [next sections](#dependencies) for platform-dependent instructions and dependencies.
 3. Build a `jsh` binary in the current directory. Either:
