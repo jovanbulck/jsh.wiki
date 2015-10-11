@@ -1,6 +1,6 @@
 TODO introduction + "Philosophy and Architecture"
 
-`jsh` (jo-shell): A basic UNIX shell implementation in C. `jsh` is free software and makes use of the `GNU Readline` library for input line editing and history.
+`jsh`: A basic UNIX shell implementation in C. `jsh` is free software and makes use of the `GNU Readline` library for input line editing and history.
 
 ##  Configuration files:
  * `~/.jshrc`: file containing commands to be executed at login
