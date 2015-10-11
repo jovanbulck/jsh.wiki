@@ -1,11 +1,11 @@
 Welcome to the `jsh` wiki! You can find up-to-date information on the `jsh` project here.
 ```
-                                      _     __ 
-                                     (_)__ / / 
-                                    / (_-</ _ \
-                                 __/ /___/_//_/
-                                |___/          
-                                      a basic UNIX shell implementation in C
+                                _     __ 
+                               (_)__ / / 
+                              / (_-</ _ \
+                           __/ /___/_//_/
+                          |___/          
+                                a basic UNIX shell implementation in C
 ```
 ## Quick navigation
 | [About](https://github.com/jovanbulck/jsh/wiki/About) | [Installation guide](https://github.com/jovanbulck/jsh/wiki/Compiling-and-running) | [Configuration](https://github.com/jovanbulck/jsh/wiki/Sample-configuration-files) | [Manual](https://github.com/jovanbulck/jsh/wiki/Manual) | [Contributing](https://github.com/jovanbulck/jsh/blob/master/CONTRIBUTING.md) |
