@@ -64,17 +64,17 @@ Currently, the provided binaries fail to run for Tiny Core Linux. You have to co
 ```sh
 $ tce-load -wi git ncurses compiletc readline-dev
 ```
-###Fedora
+###Fedora 22 and later versions
 Install the necessary packages:
 ```sh
-$ sudo yum update
-$ sudo yum install git gcc readline-devel.i686
+$ sudo dnf update
+$ sudo dnf install git gcc readline-devel
 ```
 
 For the dialog dependency install:
 
 ```sh
-$ sudo yum install dialog-devel.i686
+$ sudo dnf install dialog-devel
 ```
 
 ## BSD UNIX
