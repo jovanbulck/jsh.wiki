@@ -1,4 +1,4 @@
-This page documents the `jsh` build process. Note you can [download](https://github.com/jovanbulck/jo-shell/releases/latest) pre-built binaries for all official `jsh` releases. Building `jsh` yourself should work fine too. `jsh` has been written with portability in mind. It should run on any POSIX compliant OS. We successfully compiled the shell for various platforms, including Linux (Arch, Ubuntu, TinyCore, Fedora), Mac OS X and BSD UNIX (FreeBSD).
+This page documents the `jsh` build process. Note you can [download](https://github.com/jovanbulck/jo-shell/releases/latest) pre-built binaries for all official `jsh` releases. Building `jsh` yourself should work fine too. `jsh` has been written with portability in mind. It should run on any POSIX compliant OS. We successfully compiled the shell for various platforms, including GNU/Linux (Arch, Ubuntu, TinyCore, Fedora), Mac OS X and BSD UNIX (FreeBSD).
 
 This page provides a step-by-step guide for compiling `jsh` If you run into problems compiling `jsh` for your platform, [let us know](https://github.com/jovanbulck/jo-shell/issues). If you tested `jsh` for another platform, feel free to edit/enhance the the platform dependent instructions below.
 
@@ -42,13 +42,13 @@ The following table lists the dependencies needed to succesfully build `jsh`:
 |------------|-----------|--------------|
 | [GNU Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) | `jsh` uses the `readline` library for user input line editing, autocompletion and command history. | The following section lists platform specific info to resolve the `libreadline` dependency. |
 | [GNU Make](https://www.gnu.org/software/make/) | The `Makefile` uses some GNU Make specific features. | Most operating systems provide `make` in the standard package manager. Note BSD provides its own (incompatible) version of `make`. See below. |
-| [dialog](http://linux.die.net/man/1/dialog) | The `dialog` utility displays in-terminal dialog boxes. It is only needed if you want to use the [installer shell script](https://github.com/jovanbulck/jo-shell/blob/master/installer.sh). | Normally it is pre-installed on a Linux / BSD system. If not, see below. Note that Mac OS X doesn't provide the tool as far as we know. |
+| [dialog](http://linux.die.net/man/1/dialog) | The `dialog` utility displays in-terminal dialog boxes. It is only needed if you want to use the [installer shell script](https://github.com/jovanbulck/jo-shell/blob/master/installer.sh). | Normally it is pre-installed on a GNU/Linux or BSD system. If not, see below. Note that Mac OS X doesn't provide the tool as far as we know. |
 | basic UNIX utilities: `install`, `uname`, `date`, `sed` | Theses utilites are used by the `Makefile` during the build process | Getting these utilites should be no problem, as they are widely available and installed on any basic UNIX system. |
 
 # Platform dependent instructions
 This section lists all platform-dependent instruction for the `jsh` build process. Feel free to edit if you want to add/enhance instructions.
 
-## Linux
+## GNU/Linux
 ### ArchLinux
 Install the necessary packages:
 ```sh
